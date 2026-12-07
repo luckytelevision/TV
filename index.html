@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob:; style-src 'self' 'unsafe-inline' blob:; img-src 'self' https: data: blob:; media-src 'self' https: blob:; connect-src 'self' https:; font-src 'self' data:; worker-src 'self' blob:; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<title>Television</title>
+<meta name="description" content="Kişisel medya oynatıcın. Telefonda, tablette, bilgisayarda ve televizyonda kaldığın yerden devam et.">
+<meta name="theme-color" content="#17131E">
+<meta name="color-scheme" content="dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Television">
+<meta name="application-name" content="Television">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Television">
+<meta property="og:title" content="Television">
+<meta property="og:description" content="Kişisel medya oynatıcın. Telefonda, tablette, bilgisayarda ve televizyonda kaldığın yerden devam et.">
+<meta property="og:url" content="https://luckytelevision.github.io/TV/">
+<meta property="og:image" content="https://luckytelevision.github.io/TV/og-image.jpg?v=3">
+<meta property="og:image:secure_url" content="https://luckytelevision.github.io/TV/og-image.jpg?v=3">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Television logosu">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Television">
+<meta name="twitter:description" content="Kişisel medya oynatıcın. Her ekranda kaldığın yerden.">
+<meta name="twitter:image" content="https://luckytelevision.github.io/TV/og-image.jpg?v=3">
+<link rel="canonical" href="https://luckytelevision.github.io/TV/">
+<link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png?v=3" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
+<link rel="manifest" href="manifest.webmanifest?v=3">
+<link rel="preload" href="fonts/instrument-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="shell.css?v=3">
+<script src="config.js?v=3" defer></script>
+<script src="shell.js?v=3" defer></script>
+</head>
+<body>
+<div class="boot" id="boot" role="status" aria-label="Yükleniyor">
+  <img src="logo.svg" alt="" width="72" height="72">
+  <span class="boot-bar"></span>
+</div>
+
+<main class="gate" id="gate" hidden>
+  <header class="gate-top">
+    <span class="wordmark"><img src="logo.svg" alt="" width="40" height="40"><span>television<i>.</i></span></span>
+    <button class="ghost-btn" type="button" data-open-install>Ana ekrana ekle</button>
+  </header>
+
+  <section class="gate-hero">
+    <div class="tvset" aria-hidden="true">
+      <div class="tvset-glow"></div>
+      <div class="tvset-screen">
+        <img src="logo.svg" alt="" class="tvset-mark">
+      </div>
+    </div>
+    <div class="gate-copy">
+      <h1>Her ekranda, kaldığın yerden.</h1>
+      <p>Kişisel medya oynatıcın telefonda, tablette, bilgisayarda ve televizyonda aynı hesapla çalışır. Televizyonda şifre yazmana gerek yok, telefonunla karekodu okutman yeterli.</p>
+      <ul class="device-line" aria-label="Desteklenen cihazlar">
+        <li>Telefon</li><li>Tablet</li><li>Bilgisayar</li><li>Televizyon</li>
+      </ul>
+    </div>
+
+    <div class="auth-card" id="authCard">
+      <div class="seg" role="tablist" aria-label="Giriş yöntemi">
+        <button role="tab" aria-selected="true" data-auth-tab="password" id="tabPassword" type="button">Şifre ile</button>
+        <button role="tab" aria-selected="false" data-auth-tab="qr" id="tabQr" type="button">Karekod ile</button>
+      </div>
+
+      <div class="auth-pane" data-pane="password">
+        <form id="loginForm" novalidate>
+          <h2 id="authTitle">Giriş yap</h2>
+          <label for="fUser">Kullanıcı adı</label>
+          <input id="fUser" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="24" required>
+          <label for="fPass">Şifre</label>
+          <div class="pass-wrap">
+            <input id="fPass" name="password" type="password" autocomplete="current-password" maxlength="72" required>
+            <button type="button" class="pass-eye" id="passEye" aria-label="Şifreyi göster">Göster</button>
+          </div>
+          <div class="reg-only" hidden>
+            <label for="fPass2">Şifre tekrar</label>
+            <input id="fPass2" type="password" autocomplete="new-password" maxlength="72">
+            <p class="fine">Kullanıcı adında küçük harf, rakam ve alt çizgi kullan (3–24 karakter). Şifre en az 10 karakter olmalı. Yeni üyelikleri yönetici onaylar.</p>
+          </div>
+          <button class="primary-btn" id="authSubmit" type="submit">Giriş yap</button>
+          <p class="form-msg" id="authMsg" role="alert"></p>
+        </form>
+        <button class="link-btn" id="authSwitch" type="button">Hesabın yok mu? Üye ol</button>
+      </div>
+
+      <div class="auth-pane" data-pane="qr" hidden>
+        <h2>Karekod ile giriş</h2>
+        <div class="qr-wrap">
+          <div class="qr" id="qrBox" aria-label="Giriş karekodu"></div>
+          <div class="qr-side">
+            <p class="qr-label">Bağlantı kodu</p>
+            <p class="pair-code" id="pairCode">— — —</p>
+            <p class="qr-timer" id="qrTimer"></p>
+          </div>
+        </div>
+        <ol class="steps">
+          <li>Telefonunda Television'ı aç ve giriş yap.</li>
+          <li>Karekodu kamerayla okut ya da Ayarlar &gt; Cihaz bağla bölümüne kodu yaz.</li>
+          <li>Telefonundan onayla, bu ekran kendiliğinden açılır.</li>
+        </ol>
+        <p class="form-msg" id="qrMsg" role="status"></p>
+        <button class="ghost-btn" type="button" id="qrRefresh" hidden>Yeni kod al</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="install" id="install" aria-labelledby="installTitle">
+    <h2 id="installTitle">Ana ekrana ekle</h2>
+    <p class="install-lead">Television'ı uygulama gibi kullan: tam ekran açılır, logosuyla ana ekranında durur ve telefon bildirimlerini alabilir.</p>
+    <div class="install-grid">
+      <article>
+        <h3>iPhone ve iPad</h3>
+        <ol class="steps">
+          <li>Bu sayfayı <b>Safari</b> ile aç.</li>
+          <li>Alttaki <b>Paylaş</b> düğmesine dokun (yukarı ok çıkan kare).</li>
+          <li>Listeyi kaydır ve <b>Ana Ekrana Ekle</b>'yi seç.</li>
+          <li>Adın Television olduğunu kontrol et ve <b>Ekle</b>'ye dokun.</li>
+          <li>Artık ana ekrandaki logodan aç. Bildirim almak için uygulamayı bu ikondan açıp Ayarlar &gt; Bildirimler'i etkinleştir.</li>
+        </ol>
+      </article>
+      <article>
+        <h3>Android</h3>
+        <ol class="steps">
+          <li>Bu sayfayı <b>Chrome</b> ile aç.</li>
+          <li>Sağ üstteki <b>⋮</b> menüsüne dokun.</li>
+          <li><b>Ana ekrana ekle</b> ya da <b>Uygulamayı yükle</b>'yi seç.</li>
+          <li><b>Yükle</b>'ye dokun.</li>
+          <li>Television artık uygulama listende. Açıp Ayarlar &gt; Bildirimler'den telefon bildirimlerini aç.</li>
+        </ol>
+        <button class="primary-btn install-now" type="button" id="installNow" hidden>Şimdi yükle</button>
+      </article>
+      <article>
+        <h3>Televizyon ve bilgisayar</h3>
+        <ol class="steps">
+          <li>Televizyonun tarayıcısında bu adresi aç.</li>
+          <li><b>Karekod ile</b> sekmesini seç.</li>
+          <li>Telefonunla karekodu okut ve onayla.</li>
+          <li>Bilgisayarda Chrome veya Edge adres çubuğundaki yükle simgesiyle uygulama olarak kurabilirsin.</li>
+        </ol>
+      </article>
+    </div>
+  </section>
+  <footer class="gate-foot">Television yalnızca davetli üyeler içindir.</footer>
+</main>
+
+<section class="center-screen" id="pendingScreen" hidden>
+  <div class="center-card">
+    <img src="logo.svg" alt="" width="56" height="56">
+    <h1>Üyeliğin onay bekliyor</h1>
+    <p id="pendingText">Yönetici onayladığında bu ekran kendiliğinden açılacak.</p>
+    <p class="fine" id="pendingUser"></p>
+    <button class="ghost-btn" type="button" id="pendingLogout">Çıkış yap</button>
+  </div>
+</section>
+
+<section class="center-screen" id="pairScreen" hidden>
+  <div class="center-card">
+    <img src="logo.svg" alt="" width="56" height="56">
+    <div id="pairAsk">
+      <h1>Bir cihaz hesabına bağlanmak istiyor</h1>
+      <p id="pairDevice">Cihaz bilgisi alınıyor…</p>
+      <p class="pair-code" id="pairAskCode"></p>
+      <div class="row-btns">
+        <button class="primary-btn" type="button" id="pairApprove">Onayla ve bağla</button>
+        <button class="ghost-btn" type="button" id="pairReject">Reddet</button>
+      </div>
+      <p class="fine">Bu cihazı sen açmadıysan reddet. Onaylarsan o cihaz senin hesabınla açılır, istediğin zaman Ayarlar &gt; Cihazlarım'dan çıkış yaptırabilirsin.</p>
+    </div>
+    <div id="pairWait" hidden>
+      <h1>Bağlanıyor…</h1>
+      <p>Cihazın ekranı birkaç saniye içinde açılacak.</p>
+    </div>
+    <form id="pairNameForm" hidden novalidate>
+      <h1>Cihaz bağlandı</h1>
+      <p>Cihazlarım listesinde tanıman için bu cihaza bir ad ver. İstersen atlayabilirsin.</p>
+      <label for="pairName">Cihaz adı</label>
+      <input id="pairName" maxlength="40" autocomplete="off" placeholder="Örneğin Salon TV">
+      <div class="row-btns">
+        <button class="primary-btn" type="submit">Kaydet</button>
+        <button class="ghost-btn" type="button" id="pairSkip">Atla</button>
+      </div>
+    </form>
+    <p class="form-msg" id="pairMsg" role="alert"></p>
+  </div>
+</section>
+
+<div id="app" hidden></div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+</body>
+</html>
