@@ -5,5 +5,5 @@ window.TV_CONFIG = {
   workerUrl: 'https://television.luckytelevisionapp.workers.dev',
   siteUrl: 'https://luckytelevision.github.io/TV/',
   bundle: 'television-private/app.json',
-  version: '3.0.0'
+  version: '3.1.0'
 };
